@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-16 16:04+0000\n"
+"PO-Revision-Date: 2026-12-17 17:26+0000\n"
 "Last-Translator: enterthedragon <julian@hotmail.de>\n"
 "Language: de_de\n"
 "MIME-Version: 1.0\n"
@@ -363,12 +363,12 @@ msgstr "Lokaler Untertitel verfügbar"
 #: /16x9/Custom_1117_MusicVisSettings.xml
 msgctxt "#31068"
 msgid "Lyrics add-on"
-msgstr "Liedtext-Add-on"
+msgstr "Liedtexte-Addon"
 
 #: /16x9/Custom_1117_MusicVisSettings.xml
 msgctxt "#31069"
 msgid "Lyrics add-on settings"
-msgstr "Einstellungen für Liedtext-Add-on"
+msgstr "Einstellungen für Liedtexte-Addon"
 
 #: /16x9/View_507_FanartList.xml
 msgctxt "#31070"
@@ -798,7 +798,7 @@ msgstr "Filme und Serien"
 #: /16x9/Variables.xml /shortcuts/overrides.xml
 msgctxt "#31155"
 msgid "Video and music add-ons"
-msgstr "Video- und Musik-Add-ons"
+msgstr "Video- und Musik-Addons"
 
 #: /16x9/SkinSettings.xml /16x9/Includes_MediaMenu.xml
 msgctxt "#31156"
@@ -1493,7 +1493,7 @@ msgstr "Favorit"
 #: /shortcuts/overrides.xml
 msgctxt "#31294"
 msgid "Custom favourite addons"
-msgstr "Eigene Favoriten-Add-ons"
+msgstr "Eigene Favoriten-Addons"
 
 #: /16x9/Includes_CustomSelect.xml
 msgctxt "#31295"
@@ -1970,7 +1970,7 @@ msgstr "Ermöglicht die Farbauswahl."
 #: /16x9/Includes_Settings.xml
 msgctxt "#31904"
 msgid "Install and select image addons."
-msgstr "Bild-Add-ons installieren und auswählen."
+msgstr "Bild-Addons installieren und auswählen."
 
 #: /16x9/Includes_Settings.xml
 msgctxt "#31905"
@@ -2029,7 +2029,7 @@ msgstr ""
 msgctxt "#31914"
 msgid "Create a custom addon favourite from installed addons. For use in main menu widgets."
 msgstr ""
-"Erstellt einen eigenen Add-on-Favoriten aus installierten Add-ons zur "
+"Erstellt einen eigenen Addon-Favoriten aus installierten Addons zur "
 "Verwendung in Hauptmenü-Widgets."
 
 #: /16x9/Includes_Settings.xml
@@ -2083,7 +2083,7 @@ msgstr "Artwork anpassen und unterstützte Artwork-Pakete installieren."
 #: /16x9/Includes_Settings.xml
 msgctxt "#31924"
 msgid "Install and configure supported addons."
-msgstr "Unterstützte Add-ons installieren und konfigurieren."
+msgstr "Unterstützte Addons installieren und konfigurieren."
 
 #: /16x9/Includes_Settings.xml
 msgctxt "#31925"
