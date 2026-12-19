@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-03-31 11:13+0000\n"
+"PO-Revision-Date: 2026-12-19 11:27+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-"
 "ons-skins/skin-madnox/es_es/>\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: /16x9/DialogAddonSettings.xml /16x9/Variables.xml /16x9/DialogTextViewer.xml /16x9/Custom_1100_TextViewer.xml /16x9/script-skin_helper_service-ColorPicker.xml
 msgctxt "#31000"
@@ -363,12 +363,12 @@ msgstr "Subtítulos locales disponibles"
 #: /16x9/Custom_1117_MusicVisSettings.xml
 msgctxt "#31068"
 msgid "Lyrics add-on"
-msgstr "Add-on de letras"
+msgstr "Addon de letras"
 
 #: /16x9/Custom_1117_MusicVisSettings.xml
 msgctxt "#31069"
 msgid "Lyrics add-on settings"
-msgstr "Ajustes de add-on de letras"
+msgstr "Ajustes de Addon de letras"
 
 #: /16x9/View_507_FanartList.xml
 msgctxt "#31070"
@@ -888,7 +888,7 @@ msgstr "CD clear"
 #: /16x9/Variables.xml /shortcuts/mainmenu.DATA.xml /shortcuts/overrides.xml
 msgctxt "#31173"
 msgid "Live TV"
-msgstr "TV en directo"
+msgstr "TV en Directo"
 
 #: /16x9/SkinSettings.xml
 msgctxt "#31174"
@@ -1078,7 +1078,7 @@ msgstr "Grande"
 #: /16x9/Includes_CustomSelect.xml /16x9/Includes_MediaMenu.xml
 msgctxt "#31211"
 msgid "Movie/TV show info"
-msgstr "Info Película/Programa de TV"
+msgstr "Info película/programa de TV"
 
 #: /16x9/Includes_MediaMenu.xml
 msgctxt "#31212"
@@ -1493,7 +1493,7 @@ msgstr "Favorito"
 #: /shortcuts/overrides.xml
 msgctxt "#31294"
 msgid "Custom favourite addons"
-msgstr "Add-ons favoritos personalizados"
+msgstr "Addons favoritos personalizados"
 
 #: /16x9/Includes_CustomSelect.xml
 msgctxt "#31295"
@@ -1563,7 +1563,7 @@ msgstr "Fondo de portada de género"
 #: /16x9/Includes_CustomSelect.xml
 msgctxt "#31308"
 msgid "Artist album cover background"
-msgstr "Fondo de portada de intérprete del álbum"
+msgstr "Fondo de portada de artista del álbum"
 
 #: /16x9/SkinSettings.xml
 msgctxt "#31309"
@@ -1648,7 +1648,7 @@ msgstr "Caja de Película/Episodio"
 #: /16x9/Includes_CustomSelect.xml
 msgctxt "#31325"
 msgid "Movie/TV show case"
-msgstr "Caja de Película/Programa de TV"
+msgstr "Caja de película/programa de TV"
 
 #: /16x9/Includes_CustomSelect.xml
 msgctxt "#31326"
@@ -1788,12 +1788,12 @@ msgstr "Info de actor en TMDb"
 #: /16x9/Includes_CustomSelect.xml
 msgctxt "#31353"
 msgid "Artist slideshow"
-msgstr "Presentación de intérprete"
+msgstr "Presentación de artista"
 
 #: /16x9/Includes_CustomSelect.xml
 msgctxt "#31354"
 msgid "Artist slideshow settings"
-msgstr "Ajustes de presentación de intérprete"
+msgstr "Ajustes de presentación de artista"
 
 #: /16x9/Custom_1110_CustomSelectContainer.xml
 msgctxt "#31355"
@@ -1828,12 +1828,12 @@ msgstr "Filtrado"
 #: /16x9/Custom_1110_CustomSelectContainer.xml
 msgctxt "#31361"
 msgid "Now playing music discart fallback"
-msgstr "Arte de disco de respaldo en Reproduciendo ahora de música"
+msgstr "Arte de disco de respaldo en reproduciendo ahora de música"
 
 #: /16x9/Custom_1110_CustomSelectContainer.xml
 msgctxt "#31362"
 msgid "Now playing video discart fallback"
-msgstr "Arte de disco de respaldo en Reproduciendo ahora de vídeo"
+msgstr "Arte de disco de respaldo en reproduciendo ahora de vídeo"
 
 #: /16x9/SkinSettings.xml
 msgctxt "#31363"
@@ -1878,7 +1878,7 @@ msgstr "Resultados de búsqueda"
 #: /16x9/Custom_1112_Search.xml
 msgctxt "#31371"
 msgid "Music video artists"
-msgstr "Intérpretes de vídeo musical"
+msgstr "Artistas de vídeo musical"
 
 #: /16x9/Includes_CustomSelect.xml
 msgctxt "#31372"
@@ -1970,7 +1970,7 @@ msgstr "Proporciona selección de color."
 #: /16x9/Includes_Settings.xml
 msgctxt "#31904"
 msgid "Install and select image addons."
-msgstr "Instala y gestiona add-ons de imagen."
+msgstr "Instala y gestiona Addons de imagen."
 
 #: /16x9/Includes_Settings.xml
 msgctxt "#31905"
@@ -2027,8 +2027,8 @@ msgstr ""
 msgctxt "#31914"
 msgid "Create a custom addon favourite from installed addons. For use in main menu widgets."
 msgstr ""
-"Crea add-ons favoritos personalizados de los add-ons instalados. Para usar "
-"en widgets del menú principal."
+"Crea Addons favoritos personalizados de los Addons instalados. Para usar en "
+"widgets del menú principal."
 
 #: /16x9/Includes_Settings.xml
 msgctxt "#31915"
@@ -2082,7 +2082,7 @@ msgstr "Personalizar el arte e instalar packs de arte soportados."
 #: /16x9/Includes_Settings.xml
 msgctxt "#31924"
 msgid "Install and configure supported addons."
-msgstr "Instalar y configurar addons soportados."
+msgstr "Instalar y configurar Addons soportados."
 
 #: /16x9/Includes_Settings.xml
 msgctxt "#31925"
@@ -2094,7 +2094,9 @@ msgstr ""
 #: /16x9/Includes_Settings.xml
 msgctxt "#31926"
 msgid "Shows scroll letter when scrolling in library views."
-msgstr "Muestra la letra en el desplazamiento de la vista."
+msgstr ""
+"Muestra la letra de desplazamiento al desplazarse por las vistas de la "
+"colección."
 
 #: /16x9/Includes_Settings.xml
 msgctxt "#31927"
@@ -2292,7 +2294,7 @@ msgctxt "#31960"
 msgid "Download images and additional information from fanart.tv and theaudiodb.com of the currently playing artist. For fullscreen music, internet streams and radio."
 msgstr ""
 "Descargar imágenes e información adicional de fanart.tv y theaudiodb.com del "
-"intérprete que está sonando. Para música a pantalla completa, emisiones de "
+"artista que está sonando. Para música a pantalla completa, emisiones de "
 "internet y radio."
 
 #: /16x9/Includes_Settings.xml
@@ -2305,7 +2307,7 @@ msgstr ""
 #: /16x9/Includes_Settings.xml
 msgctxt "#31962"
 msgid "Artist slideshow script settings."
-msgstr "Ajustes de script de presentación de intérprete."
+msgstr "Ajustes de script de presentación de artista."
 
 #: /16x9/Includes_Settings.xml
 msgctxt "#31963"
@@ -2320,7 +2322,8 @@ msgstr "Un atajo a la lista de reproducción de música si no está vacía."
 #: /16x9/Includes_Settings.xml
 msgctxt "#31965"
 msgid "Shortcut to fullscreen when media is playing."
-msgstr "Atajo a pantalla completa cuando se reproduce algo."
+msgstr ""
+"Acceso directo a pantalla completa cuando se está reproduciendo contenido."
 
 #: /16x9/Includes_Settings.xml
 msgctxt "#31966"
@@ -2330,7 +2333,7 @@ msgstr "Pulsar para abrir el menú atajos."
 #: /16x9/Includes_Settings.xml
 msgctxt "#31967"
 msgid "Player controls when media is playing."
-msgstr "Controles del reproductor cuando se reproduce algo."
+msgstr "Controles del reproductor cuando se está reproduciendo contenido."
 
 #: /16x9/Includes_Settings.xml
 msgctxt "#31968"
